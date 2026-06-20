@@ -1,0 +1,633 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Erick Matheus da Silva Vieira — Desenvolvedor Web focado em criar experiências digitais modernas, responsivas e de alta performance, com projetos em HTML, CSS, JavaScript ." /> 
+  <title>Erick Matheus Da Silva Vieira — Desenvolvedor Web</title>
+
+  <!-- Google Fonts: Space Grotesk (display) + Inter (texto) + JetBrains Mono (código/dados) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js" defer></script>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===================== CURSOR PERSONALIZADO (desktop) ===================== -->
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"></div>
+
+  <!-- ===================== BARRA DE PROGRESSO DE LEITURA ===================== -->
+  <div class="scroll-progress" aria-hidden="true"><span id="scrollProgressBar"></span></div>
+
+  <!-- ===================== LOADER INICIAL ===================== -->
+  <div id="preloader" aria-hidden="true">
+    <div class="preloader-content">
+      <span class="preloader-prompt">erick@dev:~$</span>
+      <span class="preloader-text" id="preloaderText"></span><span class="preloader-cursor">_</span>
+    </div>
+  </div>
+
+  <!-- ===================== HEADER / NAVEGAÇÃO ===================== -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#home" class="logo" aria-label="Página inicial">
+        <span class="logo-bracket">&lt;</span>EMV<span class="logo-bracket">/&gt;</span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Navegação principal">
+        <ul>
+          <li><a href="#home" class="nav-link active" data-section="home"><span class="nav-index">00</span>Início</a></li>
+          <li><a href="#about" class="nav-link" data-section="about"><span class="nav-index">01</span>Sobre</a></li>
+          <li><a href="#skills" class="nav-link" data-section="skills"><span class="nav-index">02</span>Habilidades</a></li>
+          <li><a href="#projects" class="nav-link" data-section="projects"><span class="nav-index">03</span>Projetos</a></li>
+          <li><a href="#services" class="nav-link" data-section="services"><span class="nav-index">04</span>Serviços</a></li>
+          <li><a href="#contact" class="nav-link" data-section="contact"><span class="nav-index">05</span>Contato</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Alternar modo escuro/claro" title="Alternar tema">
+          <i data-lucide="moon" class="icon-moon"></i>
+          <i data-lucide="sun" class="icon-sun"></i>
+        </button>
+        <a href="#contact" class="btn btn-small btn-primary header-cta">Fale comigo</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===================== MENU MOBILE OVERLAY ===================== -->
+  <div class="mobile-menu" id="mobileMenu">
+    <nav aria-label="Navegação móvel">
+      <ul>
+        <li><a href="#home" class="mobile-link"><span>00</span>Início</a></li>
+        <li><a href="#about" class="mobile-link"><span>01</span>Sobre</a></li>
+        <li><a href="#skills" class="mobile-link"><span>02</span>Habilidades</a></li>
+        <li><a href="#projects" class="mobile-link"><span>03</span>Projetos</a></li>
+        <li><a href="#services" class="mobile-link"><span>04</span>Serviços</a></li>
+        <li><a href="#contact" class="mobile-link"><span>05</span>Contato</a></li>
+      </ul>
+      <div class="mobile-menu-footer">
+        <div class="mobile-socials">
+          <a href="https://github.com/" target="_blank" rel="noopener" aria-label="GitHub"><i data-lucide="github"></i></a>
+          <a href="https://instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+        </div>
+      </div>
+    </nav>
+  </div>
+
+  <main id="main-content">
+
+    <!-- ===================== 1. HERO SECTION ===================== -->
+    <section id="home" class="hero">
+      <div class="hero-bg" aria-hidden="true">
+        <div class="grid-overlay"></div>
+        <div class="glow-orb glow-orb-1"></div>
+        <div class="glow-orb glow-orb-2"></div>
+      </div>
+
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <p class="hero-eyebrow" data-aos="fade-up">
+            <span class="status-dot"></span>
+            Disponível para novos trabalhos
+          </p>
+
+          <h1 class="hero-title" data-aos="fade-up" data-aos-delay="100">
+            Olá, eu sou<br />
+            <span class="hero-name">Erick Matheus Da Silva Vieira</span>
+          </h1>
+
+          <div class="hero-typed-wrapper" data-aos="fade-up" data-aos-delay="200">
+            <span class="hero-typed-prefix">&gt;_</span>
+            <span class="hero-typed" id="typedText"></span><span class="typed-cursor">|</span>
+          </div>
+
+          <p class="hero-description" data-aos="fade-up" data-aos-delay="300">
+  Desenvolvedor Web focado na criação de sites modernos, responsivos e bem estruturados. Trabalho com HTML, CSS e JavaScript, construindo interfaces limpas, funcionais e com boa experiência para o usuário. Tenho interesse em transformar ideias em páginas web eficientes, acessíveis e visualmente profissionais.
+</p>
+
+          <div class="hero-actions" data-aos="fade-up" data-aos-delay="400">
+            <a href="#contact" class="btn btn-primary">
+              <i data-lucide="send"></i>
+              Entrar em contato
+            </a>
+            <a href="#projects" class="btn btn-outline">
+              <i data-lucide="folder-code"></i>
+              Ver projetos
+            </a>
+          </div>
+
+        </div>
+
+        <div class="hero-visual" data-aos="fade-left" data-aos-delay="200">
+          <div class="hero-photo-frame">
+            <div class="hero-photo-glow"></div>
+            <img
+           src="./assets/img.png.jpg"
+  alt="Foto de Erick Matheus Da Silva Vieira"
+  width="520" height="620"
+/>
+  
+            />
+            <div class="code-chip">
+              <span class="dot dot-red"></span>
+              <span class="dot dot-yellow"></span>
+              <span class="dot dot-green"></span>
+              <span class="code-chip-text">build: passing</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-indicator" aria-label="Rolar para a seção Sobre">
+        <span>Scroll</span>
+        <i data-lucide="chevron-down"></i>
+      </a>
+    </section>
+
+    <!-- ===================== 2. SOBRE MIM ===================== -->
+    <section id="about" class="section about-section">
+      <div class="container">
+        <div class="section-header" data-aos="fade-up">
+          <span class="section-tag"><i data-lucide="user"></i>01 / Sobre mim</span>
+          <h2 class="section-title">A pessoa por trás do código</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-image-col" data-aos="fade-right">
+            <div class="about-image-frame">
+             <img
+             <img
+  src="./assets/img.png.jpg"
+  alt="Foto de Erick Matheus Da Silva Vieira"
+  width="520" height="620"
+/>
+  
+/>
+              <div class="about-image-tag">
+                <i data-lucide="map-pin"></i>
+                Sapucaia do Sul, RS — Brasil
+              </div>
+            </div>
+          </div>
+
+         <div class="about-text-col">
+  <p class="about-lead" data-aos="fade-up">
+    Sou desenvolvedor web em formação contínua, com foco na criação de sites modernos, responsivos e bem estruturados. Iniciei minha jornada em um curso técnico, onde tive os primeiros contatos com desenvolvimento de sistemas e construção de interfaces para a web.
+  </p>
+
+  <p data-aos="fade-up" data-aos-delay="100">
+    Desde o início, comecei desenvolvendo pequenos projetos durante o curso técnico, como páginas estáticas e sistemas simples, o que despertou meu interesse por transformar ideias em soluções digitais funcionais. Com o tempo, evoluí meus conhecimentos em HTML, CSS e JavaScript, aprimorando a construção de interfaces mais organizadas e profissionais.
+  </p>
+
+  <p data-aos="fade-up" data-aos-delay="150">
+    Acredito que o desenvolvimento web vai além do código: envolve entender problemas e criar experiências úteis para o usuário. Hoje continuo evoluindo meus projetos, estudando boas práticas e buscando melhorar constantemente a qualidade do que construo na web.
+  </p>
+</div>
+
+            <div class="about-info-grid" data-aos="fade-up" data-aos-delay="200">
+              <div class="about-info-item">
+                <span class="about-info-label">Nome completo</span>
+                <span class="about-info-value">Erick Matheus Da Silva Vieira</span>
+              </div>
+              <div class="about-info-item">
+                <span class="about-info-label">E-mail</span>
+                <span class="about-info-value">erick.vieira.dev@gmail.com</span>
+              </div>
+              <div class="about-info-item">
+                <span class="about-info-label">Localização</span>
+                <span class="about-info-value">Sapucaia do Sul, RS — Brasil</span>
+              </div>
+              <div class="about-info-item">
+                <span class="about-info-label">Disponibilidade</span>
+                <span class="about-info-value">Freelance &amp; Tempo integral</span>
+              </div>
+              <div class="about-info-item">
+                <span class="about-info-label">Idiomas</span>
+                <span class="about-info-value">Português</span>
+              </div>
+              <div class="about-info-item">
+                <span class="about-info-label">Foco atual</span>
+                <span class="about-info-value">Desenvolvimento web sites</span>
+              </div>
+            </div>
+
+            <div class="about-actions" data-aos="fade-up" data-aos-delay="250">
+              <a href="#" class="btn btn-primary" id="downloadCvBtn">
+                <i data-lucide="download"></i>
+                Baixar currículo
+              </a>
+              <a href="#contact" class="btn btn-ghost">
+                Vamos conversar
+                <i data-lucide="arrow-up-right"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 3. HABILIDADES ===================== -->
+    <section id="skills" class="section skills-section">
+      <div class="container">
+        <div class="section-header" data-aos="fade-up">
+          <span class="section-tag"><i data-lucide="cpu"></i>02 / Habilidades</span>
+          <h2 class="section-title">Stack técnico &amp; competências</h2>
+          <p class="section-subtitle">
+            Um panorama das ferramentas e linguagens que uso no dia a dia para construir
+            sites modernos e funcionais.
+          </p>
+        </div>
+
+        <div class="skills-tabs" data-aos="fade-up" data-aos-delay="100">
+          <button class="skills-tab active" data-tab="frontend">Front-end</button>
+          <button class="skills-tab" data-tab="backend">Back-end</button>
+          <button class="skills-tab" data-tab="tools">Ferramentas &amp; DevOps</button>
+        </div>
+
+        <!-- Painel Front-end -->
+<div class="skills-panel active" data-panel="frontend">
+  <div class="skills-bars">
+
+    <div class="skill-bar" data-aos="fade-up" data-percent="94">
+      <div class="skill-bar-head">
+        <span class="skill-name"><i data-lucide="braces"></i>JavaScript</span>
+        <span class="skill-percent">94%</span>
+      </div>
+      <div class="skill-track"><div class="skill-fill" style="--target: 94%"></div></div>
+    </div>
+
+    <div class="skill-bar" data-aos="fade-up" data-aos-delay="50" data-percent="92">
+      <div class="skill-bar-head">
+        <span class="skill-name"><i data-lucide="code"></i>HTML & CSS</span>
+        <span class="skill-percent">92%</span>
+      </div>
+      <div class="skill-track"><div class="skill-fill" style="--target: 92%"></div></div>
+    </div>
+
+  </div>
+</div>
+        
+        <!-- Painel Back-end -->
+<div class="skills-panel" data-panel="backend">
+  <div class="skills-bars">
+
+    <div class="skill-bar" data-aos="fade-up" data-percent="88">
+      <div class="skill-bar-head">
+        <span class="skill-name"><i data-lucide="server"></i>Node.js</span>
+        <span class="skill-percent">88%</span>
+      </div>
+      <div class="skill-track"><div class="skill-fill" style="--target: 88%"></div></div>
+    </div>
+
+    <div class="skill-bar" data-aos="fade-up" data-aos-delay="50" data-percent="85">
+      <div class="skill-bar-head">
+        <span class="skill-name"><i data-lucide="database"></i>MySQL</span>
+        <span class="skill-percent">85%</span>
+      </div>
+      <div class="skill-track"><div class="skill-fill" style="--target: 85%"></div></div>
+    </div>
+
+  </div>
+</div>
+
+        <!-- Painel Ferramentas -->
+<div class="skills-panel" data-panel="tools">
+  <div class="skills-bars">
+
+    <div class="skill-bar" data-aos="fade-up" data-percent="90">
+      <div class="skill-bar-head">
+        <span class="skill-name"><i data-lucide="github"></i>GitHub</span>
+        <span class="skill-percent">90%</span>
+      </div>
+      <div class="skill-track"><div class="skill-fill" style="--target: 90%"></div></div>
+    </div>
+
+    <div class="skill-bar" data-aos="fade-up" data-aos-delay="50" data-percent="92">
+      <div class="skill-bar-head">
+        <span class="skill-name"><i data-lucide="code-2"></i>VS Code</span>
+        <span class="skill-percent">92%</span>
+      </div>
+      <div class="skill-track"><div class="skill-fill" style="--target: 92%"></div></div>
+    </div>
+
+    <div class="skill-bar" data-aos="fade-up" data-aos-delay="100" data-percent="80">
+      <div class="skill-bar-head">
+        <span class="skill-name"><i data-lucide="layers"></i>Canvas</span>
+        <span class="skill-percent">80%</span>
+      </div>
+      <div class="skill-track"><div class="skill-fill" style="--target: 80%"></div></div>
+    </div>
+
+    <div class="skill-bar" data-aos="fade-up" data-aos-delay="150" data-percent="78">
+      <div class="skill-bar-head">
+        <span class="skill-name"><i data-lucide="monitor"></i>NetBeans</span>
+        <span class="skill-percent">78%</span>
+      </div>
+      <div class="skill-track"><div class="skill-fill" style="--target: 78%"></div></div>
+    </div>
+
+    <div class="skill-bar" data-aos="fade-up" data-aos-delay="200" data-percent="85">
+      <div class="skill-bar-head">
+        <span class="skill-name"><i data-lucide="database"></i>MySQL</span>
+        <span class="skill-percent">85%</span>
+      </div>
+      <div class="skill-track"><div class="skill-fill" style="--target: 85%"></div></div>
+    </div>
+
+  </div>
+</div>
+    </section>
+
+   <!-- ===================== 4. PROJETOS ===================== -->
+<section id="projects" class="section projects-section">
+  <div class="container">
+    <div class="section-header" data-aos="fade-up">
+      <span class="section-tag"><i data-lucide="folder-code"></i>03 / Projetos</span>
+      <h2 class="section-title">Projetos recentes</h2>
+      <p class="section-subtitle">
+        Alguns dos projetos que desenvolvi aplicando HTML, CSS e JavaScript em soluções reais.
+      </p>
+    </div>
+
+    <div class="projects-grid" id="projectsGrid">
+
+      <!-- Projeto 1 -->
+      <article class="project-card" data-category="frontend" data-aos="fade-up">
+        <div class="project-image">
+          <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?q=80&w=900&auto=format&fit=crop" 
+               alt="Site do Colégio Técnico KNOW" loading="lazy" />
+          <div class="project-overlay">
+            <a href="#" class="project-link-icon" aria-label="Ver projeto ao vivo" target="_blank" rel="noopener">
+              <i data-lucide="external-link"></i>
+            </a>
+            <a href="#" class="project-link-icon" aria-label="Ver código no GitHub" target="_blank" rel="noopener">
+              <i data-lucide="github"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="project-body">
+          <span class="project-category">Projeto Web · Institucional</span>
+          <h3>Colégio Técnico KNOW</h3>
+          <p>
+            Desenvolvimento de um site institucional para uma escola técnica, com foco em apresentação de cursos,
+            navegação simples e design responsivo.
+          </p>
+          <ul class="project-tags">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- Projeto 2 -->
+      <article class="project-card" data-category="frontend" data-aos="fade-up" data-aos-delay="100">
+        <div class="project-image">
+          <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?q=80&w=900&auto=format&fit=crop" 
+               alt="Site de jogos Jumpergames" loading="lazy" />
+          <div class="project-overlay">
+            <a href="#" class="project-link-icon" aria-label="Ver projeto ao vivo" target="_blank" rel="noopener">
+              <i data-lucide="external-link"></i>
+            </a>
+            <a href="#" class="project-link-icon" aria-label="Ver código no GitHub" target="_blank" rel="noopener">
+              <i data-lucide="github"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="project-body">
+          <span class="project-category">Projeto Web · Jogos</span>
+          <h3>Jumpergames</h3>
+          <p>
+            Site de jogos desenvolvido com foco em interação e entretenimento, com interface dinâmica e
+            navegação simples para acesso aos jogos.
+          </p>
+          <ul class="project-tags">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+          </ul>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+   <!-- ===================== 5. SERVIÇOS ===================== -->
+<section id="services" class="section services-section">
+  <div class="container">
+
+    <div class="section-header" data-aos="fade-up">
+      <span class="section-tag">
+        <i data-lucide="layers"></i>04 / Serviços
+      </span>
+
+      <h2 class="section-title">Soluções para Web</h2>
+
+      <p class="section-subtitle">
+        Desenvolvimento de sites modernos, rápidos e focados em resultado.
+      </p>
+    </div>
+
+    <div class="services-grid">
+
+      <div class="service-card" data-aos="fade-up">
+        <div class="service-number">01</div>
+        <i data-lucide="globe" class="service-icon"></i>
+        <h3>Criação de Sites Profissionais</h3>
+        <p>Sites modernos, responsivos e otimizados para qualquer dispositivo.</p>
+      </div>
+
+      <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+        <div class="service-number">02</div>
+        <i data-lucide="layout-template" class="service-icon"></i>
+        <h3>Landing Pages de Alta Conversão</h3>
+        <p>Páginas estratégicas focadas em vendas, leads e presença digital.</p>
+      </div>
+
+      <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+        <div class="service-number">03</div>
+        <i data-lucide="smartphone" class="service-icon"></i>
+        <h3>Sites Responsivos</h3>
+        <p>Experiência perfeita em celular, tablet e computador com design adaptado.</p>
+      </div>
+
+      <div class="service-card" data-aos="fade-up" data-aos-delay="300">
+        <div class="service-number">04</div>
+        <i data-lucide="search-check" class="service-icon"></i>
+        <h3>SEO Básico para Sites</h3>
+        <p>Estrutura otimizada para aparecer melhor no Google e melhorar alcance.</p>
+      </div>
+
+      <div class="service-card" data-aos="fade-up" data-aos-delay="400">
+        <div class="service-number">05</div>
+        <i data-lucide="paintbrush" class="service-icon"></i>
+        <h3>UI/UX para Web</h3>
+        <p>Interfaces modernas com foco em experiência do usuário e navegação fluida.</p>
+      </div>
+
+      <div class="service-card" data-aos="fade-up" data-aos-delay="500">
+        <div class="service-number">06</div>
+        <i data-lucide="refresh-cw" class="service-icon"></i>
+        <h3>Melhoria de Sites Existentes</h3>
+        <p>Reestruturação de sites antigos para deixá-los rápidos, modernos e funcionais.</p>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+    <!-- ===================== 6. CONTATO ===================== -->
+   <section id="contact" class="section contact-section">
+  <div class="container">
+    <div class="section-header" data-aos="fade-up">
+      <span class="section-tag"><i data-lucide="send"></i>05 / Contato</span>
+      <h2 class="section-title">Vamos construir algo juntos?</h2>
+      <p class="section-subtitle">
+        Tem um projeto em mente ou quer conversar sobre tecnologia? Me envie uma mensagem.
+      </p>
+    </div>
+
+    <div class="contact-grid">
+      <div class="contact-info-col" data-aos="fade-right">
+
+        <div class="contact-info-card">
+          <i data-lucide="mail"></i>
+          <div>
+            <span>E-mail</span>
+            <strong>erick.vieira.dev@gmail.com</strong>
+          </div>
+        </div>
+
+        <div class="contact-info-card">
+          <i data-lucide="map-pin"></i>
+          <div>
+            <span>Localização</span>
+            <strong>Sapucaia do Sul, RS — Brasil</strong>
+          </div>
+        </div>
+
+        <div class="contact-socials">
+          <span>Me encontre também em:</span>
+          <div class="contact-socials-icons">
+            <a href="https://github.com/ErickMatheus19" target="_blank" rel="noopener" aria-label="GitHub">
+              <i data-lucide="github"></i>
+            </a>
+
+            <a href="https://instagram.com/" target="_blank" rel="noopener" aria-label="Instagram">
+              <i data-lucide="instagram"></i>
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- FORMULÁRIO -->
+      <form class="contact-form" id="contactForm" data-aos="fade-left" novalidate>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name">Nome completo</label>
+            <input type="text" id="name" name="name" placeholder="Seu nome" required minlength="2" />
+          </div>
+
+          <div class="form-group">
+            <label for="email">E-mail</label>
+            <input type="email" id="email" name="email" placeholder="seu@email.com" required />
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="subject">Assunto</label>
+          <input type="text" id="subject" name="subject" placeholder="Sobre seu projeto" required minlength="3" />
+        </div>
+
+        <div class="form-group">
+          <label for="message">Mensagem</label>
+          <textarea id="message" name="message" rows="6" placeholder="Conte sua ideia..." required minlength="10"></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-full" id="submitBtn">
+          <span class="btn-text"><i data-lucide="send"></i> Enviar mensagem</span>
+        </button>
+      </form>
+      <a href="https://wa.me/5551998765432" class="whatsapp-float" target="_blank" rel="noopener" aria-label="WhatsApp">
+  <i data-lucide="message-circle"></i>
+</a>
+
+    </div>
+  </div>
+</section>
+
+  <!-- ===================== RODAPÉ ===================== -->
+  <footer class="site-footer">
+    <div class="footer-glow" aria-hidden="true"></div>
+    <div class="container footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#home" class="logo footer-logo">
+            <span class="logo-bracket">&lt;</span>EMV<span class="logo-bracket">/&gt;</span>
+          </a>
+          <p>Desenvolvedor full stack criando experiências digitais rápidas, acessíveis e bem arquitetadas.</p>
+          <div class="footer-socials">
+            <a href="https://github.com/" target="_blank" rel="noopener" aria-label="GitHub"><i data-lucide="github"></i></a>
+            <a href="https://linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn"><i data-lucide="linkedin"></i></a>
+            <a href="https://instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+            <a href="https://twitter.com/" target="_blank" rel="noopener" aria-label="Twitter/X"><i data-lucide="twitter"></i></a>
+            <a href="mailto:erick.vieira.dev@gmail.com" aria-label="E-mail"><i data-lucide="mail"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-links-col">
+          <h4>Navegação</h4>
+          <ul>
+            <li><a href="#about">Sobre</a></li>
+            <li><a href="#skills">Habilidades</a></li>
+            <li><a href="#projects">Projetos</a></li>
+            <li><a href="#services">Serviços</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links-col">
+          <h4>Contato direto</h4>
+          <ul>
+            <li><a href="mailto:erick.vieira.dev@gmail.com">erick.vieira.dev@gmail.com</a></li>
+            
+            <li>Sapucaia do Sul, RS — Brasil</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="currentYear"></span> Erick Matheus Da Silva Vieira. Todos os direitos reservados.</p>
+        <p class="footer-signature">Construído com <i data-lucide="heart" class="heart-icon"></i> usando HTML, CSS &amp; JavaScript.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================== BOTÃO VOLTAR AO TOPO ===================== -->
+  <button class="back-to-top" id="backToTop" aria-label="Voltar ao topo">
+    <i data-lucide="arrow-up"></i>
+  </button>
+
+  <!-- ===================== TOAST DE NOTIFICAÇÃO ===================== -->
+  <div class="toast" id="toast" role="alert" aria-live="assertive">
+    <i data-lucide="check-circle-2"></i>
+    <span id="toastMessage"></span>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
